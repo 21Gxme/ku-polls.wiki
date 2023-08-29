@@ -16,10 +16,3 @@ Develop a functional web app that presents poll questions and enables visitors t
 ## Tasks
 All tasks were documented on the [Project Board for Iteration 1]().
 
-## Retrospective Summary
-### What went right?
-Adhering to the tutorial. The web app functions properly, enabling visitors to vote and view the results successfully.
-### What went wrong?
-Throughout the development process, I encountered challenges due to frequent spelling errors, which occasionally led to code malfunctions.
-### What have I learned?
-I gained a foundational understanding of Django, although there's still room for improvement.
