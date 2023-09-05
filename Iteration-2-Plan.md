@@ -1,17 +1,26 @@
-## Goal
-Develop a functional web app that presents poll questions and enables visitors to select from a list of responses. The app should accurately display the vote count for each choice within the chosen poll question. It's important that the voting results persist even if the application is restarted.
+### Goal
+The goal of this iteration is to enhance the functionality of the web app by introducing an end date for polls, improving navigation and page layout, and adding convenient methods for viewers to query poll data without directly testing attributes. Additionally, this iteration aims to enhance security and portability by externalizing data. Furthermore, a unit test will be added to ensure the robustness of these new features.
 
-## Features
-1. Present a list of the latest poll questions.
-2. Each poll question should be linked to a dedicated page showcasing the question and its list of choices.
-3. Visitors should have the ability to select a poll question and cast their vote, with their vote being included in the overall count.
-4. After voting, visitors should be able to see the total votes for each choice within a poll.
-5. Each poll must have a designated publication date (start date), and it should only be visible from that date onwards.
-6. All poll questions and responses need to be stored in a database.
-7. The administrator should be capable of adding or modifying poll questions and choices.
+### Features
+1. Introduce an end date for voting on polls, restricting voting to the period between the start date and end date.
 
-## Milestone
-1. The application should effectively display an array of active polls and facilitate voting for each poll.
-2. The application should accurately present the total number of votes for each choice in a poll. The voting outcomes must persist even when the app is restarted.
-## Tasks
-All tasks were documented on the [Project Board for Iteration 2](https://github.com/users/21Gxme/projects/3/views/3?filterQuery=iteration%3A%22Iteration+2%22).
+2. Improve navigation between pages to enhance the user experience and simplify page transitions.
+
+3. Redirect users to the polls index.
+
+4. Enhance the visual appearance of the results page.
+
+5. Add comprehensive docstrings to models and views, improving code documentation and readability.
+
+6. Implement automated testing on GitHub to ensure code quality and reliability during development and integration phases.
+
+### Milestones
+1. Implement end dates for polls, allowing voting within specified timeframes.
+2. Enhance the app's navigation, making it more user-friendly.
+3. Optimize code for better performance and maintainability.
+4. Enhance code documentation with well-formatted docstrings.
+
+
+### Tasks
+- All tasks were documented on the [Project Board for Iteration 2](https://github.com/users/21Gxme/projects/3/views/3?filterQuery=iteration%3A%22Iteration+2%22).
+
