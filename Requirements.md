@@ -4,3 +4,7 @@
 4. We can only vote on polls during the time they're open.
 5. Each poll becomes visible after a certain date.
 6. The admin can create, edit, and delete poll questions, choices, and closing dates.
+7. Unpublished or closed polls are not available for voting.
+8. The homepage features a list of active polls.
+9. Users have the option to view poll results without participating in the vote.
+10. Automated unit tests are integrated on GitHub, running whenever there is a code change.
