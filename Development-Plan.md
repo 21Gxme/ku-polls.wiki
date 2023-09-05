@@ -41,6 +41,12 @@ At the start of each iteration, the project pland and project requirements are r
 |:---------:|-----------|
 |     1     | Application displays a list of active polls and allows voting on each poll. |
 |     2      | Application shows total "votes" for each choice in a poll. The results are persistent across restarts. |
+|           | Navigation offers connections between pages.         |
+|           | Configuration data has been relocated from the code to a .env file.         |
+|           | models and views come with explanatory docstrings.         |
+|           | Automated testing is executed on GitHub.       |
+
+
 
 ## Technology and Tools
 
