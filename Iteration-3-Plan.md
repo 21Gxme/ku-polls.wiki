@@ -30,7 +30,7 @@ The primary objective of Iteration 3 is to bolster the web application's securit
 5. **Testing**: Expand the unit tests, especially focusing on the new authentication features.
 
 ### Tasks
-- All tasks related to this iteration will be documented and tracked on the [Iteration 3 Task Board](https://github.com/users/21Gxme/projects/3/views/3?filterQuery=iteration%3A%22Iteration+3%22). Tasks will be converted to "Issues" on Github for better tracking and management.
+- All tasks related to this iteration will be documented and tracked on the [Iteration 3 Task Board](https://github.com/users/21Gxme/projects/3/views/5). Tasks will be converted to "Issues" on Github for better tracking and management.
 
 ### Note
 For the smooth functioning of the application during the review, two demo users will be added to the database. Their credentials will be provided in the README.md for easy access.
