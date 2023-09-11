@@ -16,7 +16,6 @@ The primary objective of Iteration 3 is to bolster the web application's securit
    
 7. **Consistent UI Elements**: Links for "Login" and "Logout" will be consistently placed across web pages, adhering to good UI design principles.
 
-8. **Logging**: (Optional) The system will log significant events like login, logout, failed login attempts, and vote submissions. This aids in monitoring and troubleshooting.
 
 ### Milestones
 1. **User Authentication Setup**: Implement a robust user authentication system.
