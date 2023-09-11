@@ -45,6 +45,13 @@ At the start of each iteration, the project pland and project requirements are r
 |           | Configuration data has been relocated from the code to a .env file.         |
 |           | models and views come with explanatory docstrings.         |
 |           | Automated testing is executed on GitHub.       |
+|     3     | Visitors must authenticate (login) to submit or change their votes. |
+|           | Authenticated users are restricted to one vote per poll. |
+|           | Users can change their votes during the voting period, with the new vote replacing the old one. |
+|           | If a user revisits a poll they've previously voted on, their prior choice is highlighted. |
+|           | Users receive visual confirmation upon vote submission. |
+|           | Secure login and logout functionality is implemented. |
+|           | "Login" and "Logout" links are consistently displayed across all web pages. |
 
 
 
