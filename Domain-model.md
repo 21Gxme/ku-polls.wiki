@@ -1,6 +1,7 @@
 ## ku-polls Domain model 
 
-![KuPoll](https://github.com/21Gxme/ku-polls/assets/113856957/d8ef7910-c112-4fdf-9360-cda5de014fe9)
+<img width="768" alt="image" src="https://github.com/21Gxme/ku-polls/assets/113856957/bbcb40c2-3a6e-4565-a386-52b42d8b83a1">
+
 
 The image depicts the domain model of the project, which consists of four primary entities:
 
