@@ -10,7 +10,6 @@ The image depicts the domain model of the project, which consists of four primar
 * `Vote`: The selection made by a user from the given choices.
 * `User`: An individual with an account, eligible to participate in the voting process.
 
-If you can't view the image, please ensure you're using light mode.
 
 ## Relationships
 
