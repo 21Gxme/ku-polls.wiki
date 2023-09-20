@@ -15,3 +15,4 @@
 15. When a user submits a vote there is visual confirmation of his vote, such as a message on the results page “Your vote for xxxx has been saved”.
 16. A visitor can login and logout.
 17. A link for “Login” or “Logout” is shown on most or all web pages. In good UI design these links appear in the same place on every page (e.g. a common header or sidebar).
+18. List of polls displays all published polls, not just newest polls. Polls are sorted by date, from newest to oldest.
