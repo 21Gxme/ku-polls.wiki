@@ -40,10 +40,10 @@ At the start of each iteration, the project pland and project requirements are r
 | Iteration | Milestone |
 |:---------:|-----------|
 |     1     | Application displays a list of active polls and allows voting on each poll. |
-|     2      | Application shows total "votes" for each choice in a poll. The results are persistent across restarts. |
+|     2     | Application shows total "votes" for each choice in a poll. The results are persistent across restarts. |
 |           | Navigation offers connections between pages.         |
 |           | Configuration data has been relocated from the code to a .env file.         |
-|           | models and views come with explanatory docstrings.         |
+|           | Models and views come with explanatory docstrings.         |
 |           | Automated testing is executed on GitHub.       |
 |     3     | Visitors must authenticate (login) to submit or change their votes. |
 |           | Authenticated users are restricted to one vote per poll. |
@@ -52,6 +52,9 @@ At the start of each iteration, the project pland and project requirements are r
 |           | Users receive visual confirmation upon vote submission. |
 |           | Secure login and logout functionality is implemented. |
 |           | "Login" and "Logout" links are consistently displayed across all web pages. |
+|     4     | List of polls displays all published polls, not just newest polls. Polls are sorted by date, from newest to oldest. |
+|           | Archived polls are accessible to users for reference and historical purposes. |
+|           | Improved user interface design and responsiveness for an enhanced user experience. |
 
 
 
